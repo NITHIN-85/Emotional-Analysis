@@ -79,7 +79,7 @@ python
 
 Data Preprocessing : Clean text, remove stopwords, tokenize, and vectorize using TF-IDF.
 
-Model Training : Train SVM classifier on labeled emotion dataset.
+Model Training : Train SVM(support vector Machine) classifier on labeled emotion dataset.
 
 Prediction & Evaluation : Predict emotions for new text and evaluate using confusion matrix, accuracy score.
 
